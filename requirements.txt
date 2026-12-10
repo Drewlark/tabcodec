@@ -1,0 +1,6 @@
+# Python side (tabcodec.py and the numpy reference codec). The C core (src/) needs only a C compiler; on macOS the
+# Metal backend and Accelerate come with the system.
+numpy
+numba
+jpeglib
+# optional: mlx (Apple-silicon GPU path for the Python reference; training); scipy + mlx for src/export_ckpt.py
